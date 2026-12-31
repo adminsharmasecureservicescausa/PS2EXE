@@ -2,12 +2,12 @@
 .SYNOPSIS
 ps2exe is a module to compile powershell scripts to executables.
 .NOTES
-Version: 1.0.11
-Date: 2021-11-21
+Version: 1.0.18
+Date: 2026-06-06
 Author: Markus Scholtes
 #>
 
-# Load modules manually for security reasons
+# Load module manually for security reasons
 . "$PSScriptRoot/ps2exe.ps1"
 
 # Define aliases
